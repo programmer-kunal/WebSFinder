@@ -2,12 +2,14 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Menu, X, Play } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { OFFICIAL_LINKS } from "@/data/links";
 
 const NAV_LINKS = [
   { label: "Try Demo", href: "#try-demo" },
+  { label: "Why S Finder", href: "/#why-sfinder" },
   { label: "Features", href: "#features" },
   { label: "Preview", href: "#preview" },
   { label: "Privacy", href: "#privacy" },
@@ -66,13 +68,13 @@ export default function Navbar() {
             className="hidden md:flex items-center gap-8"
           >
             {NAV_LINKS.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 className="text-sm font-medium text-[#ABA59C] hover:text-[#F5F0E8] transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#E8B84B] hover:after:w-full after:transition-all after:duration-200"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -117,14 +119,14 @@ export default function Navbar() {
           >
             <div className="px-4 py-5 space-y-2">
               {NAV_LINKS.map((link) => (
-                <a
+                <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
                   className="block rounded-xl px-4 py-3 text-base font-medium text-[#F5F0E8] hover:bg-[#14141A] hover:text-[#E8B84B] transition-colors"
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
               <div className="pt-3 border-t border-white/[0.08]">
                 <a

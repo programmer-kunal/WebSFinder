@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import DiscoverySimulator from "@/components/DiscoverySimulator";
 import FeaturesBento from "@/components/FeaturesBento";
+import WhySFinder from "@/components/WhySFinder";
 import AppGallery from "@/components/AppGallery";
 import PrivacyStrip from "@/components/PrivacyStrip";
 import FooterCta from "@/components/FooterCta";
@@ -13,6 +14,7 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <DiscoverySimulator />
+        <WhySFinder />
         <FeaturesBento />
         <AppGallery />
         <PrivacyStrip />
