@@ -1,26 +1,126 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-obsidian: #07070a;
+  --bg-obsidian-soft: #0b0b0f;
+  --surface-charcoal: #14141a;
+  --surface-charcoal-elevated: #1b1b22;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-gold-active: rgba(232, 184, 75, 0.45);
+  --gold-primary: #e8b84b;
+  --gold-champagne: #d4af65;
+  --crimson-velvet: #a81c38;
+  --crimson-muted: #78303c;
+  --navy-midnight: #101b30;
+  --text-ivory: #f5f0e8;
+  --text-silver: #aba59c;
+  --text-tertiary: #736e67;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-obsidian: var(--bg-obsidian);
+  --color-obsidian-soft: var(--bg-obsidian-soft);
+  --color-charcoal: var(--surface-charcoal);
+  --color-charcoal-elevated: var(--surface-charcoal-elevated);
+  --color-gold: var(--gold-primary);
+  --color-champagne: var(--gold-champagne);
+  --color-crimson: var(--crimson-velvet);
+  --color-crimson-muted: var(--crimson-muted);
+  --color-navy-midnight: var(--navy-midnight);
+  --color-ivory: var(--text-ivory);
+  --color-silver: var(--text-silver);
+  --color-tertiary: var(--text-tertiary);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cinzel), Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Gold text gradient matching S Finder banner */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fce38a 0%, #e8b84b 52%, #c68b2c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thin golden horizon flare line */
+.horizon-flare {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(232, 184, 75, 0.25) 20%,
+    rgba(252, 227, 138, 0.85) 50%,
+    rgba(232, 184, 75, 0.25) 80%,
+    transparent 100%
+  );
+  position: relative;
+}
+
+.horizon-flare::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 4px;
+  border-radius: 9999px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(252, 227, 138, 0.95) 0%,
+    rgba(232, 184, 75, 0.35) 55%,
+    transparent 100%
+  );
+  filter: blur(1px);
+}
+
+/* Subtle cinema glass surface */
+.cinema-card {
+  background: linear-gradient(180deg, rgba(27, 27, 34, 0.72) 0%, rgba(20, 20, 26, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cinema-card:hover {
+  border-color: rgba(232, 184, 75, 0.35);
+}
+
+/* Custom selection */
+::selection {
+  background-color: rgba(232, 184, 75, 0.28);
+  color: #fce38a;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07070a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22222b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 184, 75, 0.45);
 }
