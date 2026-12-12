@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ShieldCheck, HardDrive, FileText, ArrowUpRight } from "lucide-react";
 import { OFFICIAL_LINKS } from "@/data/links";
 
@@ -54,15 +55,13 @@ export default function PrivacyStrip() {
                 </div>
 
                 {item.link && (
-                  <a
+                  <Link
                     href={item.link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
                     className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84B] hover:text-[#FCE38A] transition-colors"
                   >
                     <span>{item.link.label}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
+                  </Link>
                 )}
               </div>
             );

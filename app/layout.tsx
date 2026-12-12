@@ -16,7 +16,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const siteUrl = "https://sfinder.vercel.app";
+const siteUrl = "https://websfinder.vercel.app";
 
 export const viewport: Viewport = {
   themeColor: "#07070A",
@@ -52,6 +52,7 @@ export const metadata: Metadata = {
     icon: [
       { url: "/images/sfinder-logo.png", type: "image/png" },
     ],
+    shortcut: ["/images/sfinder-logo.png"],
     apple: [
       { url: "/images/sfinder-logo.png", type: "image/png" },
     ],
