@@ -45,15 +45,15 @@ export default function HeroSection() {
               <div className="horizon-flare" />
               <p className="mt-3 text-xs sm:text-sm font-medium tracking-[0.2em] uppercase text-[#D4AF65]">
                 Movies <span className="text-[#E8B84B] mx-1.5">•</span> Series{" "}
-                <span className="text-[#E8B84B] mx-1.5">•</span> Stories{" "}
-                <span className="text-[#E8B84B] mx-1.5">•</span> Moods
+                <span className="text-[#E8B84B] mx-1.5">•</span> Discover{" "}
+                <span className="text-[#E8B84B] mx-1.5">•</span> S Like
               </p>
             </div>
 
             <p className="mt-5 max-w-xl mx-auto lg:mx-0 text-base sm:text-lg leading-relaxed text-[#ABA59C]">
-              Find movies &amp; series matched to your mood, plot idea, or
-              favorite titles. Search naturally in English, Hindi, or
-              Hinglish—with zero accounts and instant results.
+              S Finder is an AI-powered entertainment discovery platform designed
+              to make finding your next watch smarter, more personal, and
+              private.
             </p>
 
             {/* Primary & Secondary CTAs */}
